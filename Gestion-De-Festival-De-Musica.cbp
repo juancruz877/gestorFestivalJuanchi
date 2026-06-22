@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Gestion-De-Festival-De-Musica" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Gestion-De-Festival-De-Musica" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Gestion-De-Festival-De-Musica" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename="CatalogoDeVisualizacion.h" />
+		<Unit filename="Crear.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Crear.h" />
+		<Unit filename="DependenciasImpresion.h" />
+		<Unit filename="DependenciasLogicas.h" />
+		<Unit filename="DependenciasMenu.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="FiltradosCatalogo.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="FiltradosCatalogo.h" />
+		<Unit filename="MenuCatalogo.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="MenuCatalogo.h" />
+		<Unit filename="MenuGestionDePresentaciones.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="MenuGestionDePresentaciones.h" />
+		<Unit filename="MenuInicio.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="MenuInicio.h" />
+		<Unit filename="Utiles.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Utiles.h" />
+		<Unit filename="artista.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="artista.h" />
+		<Unit filename="dominio.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="dominio.h" />
+		<Unit filename="escenario.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="escenario.h" />
+		<Unit filename="main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="presentaciones.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="presentaciones.h" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

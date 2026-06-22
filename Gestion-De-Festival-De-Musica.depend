@@ -1,0 +1,443 @@
+# depslib dependency file v1.0
+1782082001 source:c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\main.c
+	<stdio.h>
+	<stdlib.h>
+	"MenuInicio.h"
+	"artista.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"FiltradosCatalogo.h"
+	"DependenciasLogicas.h"
+	"Crear.h"
+
+1781041137 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\catalogo.h
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+
+1781910060 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\administraciondeeventos.h
+	"MenuInteractivo.h"
+
+1781910060 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\catalogodevisualizacion.h
+	"string.h"
+	<stdio.h>
+	<conio.h>
+	<stdlib.h>
+
+1782153121 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\utiles.h
+
+1781996760 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\menuinteractivo.h
+	"stdlib.h"
+	"string.h"
+	"conio.h"
+	"Estructuras.h"
+	"EnumsMenuInteractivo.h"
+
+1782012202 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\estructuras.h
+
+1781908450 source:c:\users\juanc\onedrive\documentos\github\gestor-de-festival-de-musica\main.c
+	<stdio.h>
+	<stdlib.h>
+	"AdministracionDeEventos.h"
+	"CatalogoDeVisualizacion.h"
+	<stdio.h>
+	<stdlib.h>
+	"conio.h"
+	"CatalogoDeVisualizacion.h"
+	"Utiles.h"
+	"AdministracionDeEventos.h"
+	"MenuInteractivo.h"
+
+1781908450 c:\users\juanc\onedrive\documentos\github\gestor-de-festival-de-musica\administraciondeeventos.h
+	"MenuInteractivo.h"
+
+1781908450 c:\users\juanc\onedrive\documentos\github\gestor-de-festival-de-musica\catalogodevisualizacion.h
+	"string.h"
+	<stdio.h>
+	<conio.h>
+	<stdlib.h>
+
+1782153944 source:c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\artista.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"artista.h"
+	"DependenciasLogicas.h"
+
+1782154037 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\artista.h
+	"DependenciasLogicas.h"
+
+1781908450 c:\users\juanc\onedrive\documentos\github\gestor-de-festival-de-musica\utiles.h
+
+1781910568 c:\users\juanc\onedrive\documentos\github\gestor-de-festival-de-musica\menuinteractivo.h
+	"stdlib.h"
+	"string.h"
+	"conio.h"
+	"AdministracionDeEventos.h"
+	"Estructuras.h"
+	"artista.h"
+
+1781910281 c:\users\juanc\onedrive\documentos\github\gestor-de-festival-de-musica\estructuras.h
+
+1781908535 source:c:\users\juanc\onedrive\documentos\github\gestor-de-festival-de-musica\artista.c
+	<stdio.h>
+	<string.h>
+	"artista.h"
+
+1781910473 c:\users\juanc\onedrive\documentos\github\gestor-de-festival-de-musica\artista.h
+
+1782079076 source:c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\artista.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"artista.h"
+	"DependenciasLogicas.h"
+
+1782076278 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\artista.h
+	"DependenciasLogicas.h"
+
+1782078121 source:c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\main.c
+	<stdio.h>
+	<stdlib.h>
+	"MenuInicio.h"
+	"artista.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"FiltradosCatalogo.h"
+	"DependenciasLogicas.h"
+	"Crear.h"
+
+1781912050 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\catalogodevisualizacion.h
+	"string.h"
+	<stdio.h>
+	<conio.h>
+	<stdlib.h>
+
+1781912050 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\utiles.h
+
+1781912050 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\administraciondeeventos.h
+	"MenuInteractivo.h"
+
+1781912050 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\menuinteractivo.h
+	"stdlib.h"
+	"string.h"
+	"conio.h"
+	"AdministracionDeEventos.h"
+	"Estructuras.h"
+	"artista.h"
+
+1781912050 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\estructuras.h
+
+1781990286 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\artista.c
+	<stdio.h>
+	<string.h>
+	"artista.c"
+
+1781996451 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\enumsmenuinteractivo.h
+
+1782076403 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\menuinicio.h
+
+1782150572 source:c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\menucatalogo.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"conio.h"
+	"MenuCatalogo.h"
+	"DependenciasImpresion.h"
+	"DependenciasLogicas.h"
+	"FiltradosCatalogo.h"
+
+1782149192 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\menucatalogo.h
+	"DependenciasLogicas.h"
+
+1782002300 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\constantes.h
+
+1782010273 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\dependenciasmenues.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1782152615 source:c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\menugestiondepresentaciones.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"conio.h"
+	"artista.h"
+	"escenario.h"
+	"presentaciones.h"
+	"MenuGestionDePresentaciones.h"
+	"DependenciasImpresion.h"
+	"Utiles.h"
+	"FiltradosCatalogo.h"
+
+1782076472 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\menugestiondepresentaciones.h
+
+1782076472 source:c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\menuinicio.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"conio.h"
+	"MenuGestionDePresentaciones.h"
+	"MenuCatalogo.h"
+	"MenuInicio.h"
+	"DependenciasImpresion.h"
+
+1782152197 source:c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\dependenciasmenu.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"DependenciasLogicas.h"
+	"DependenciasImpresion.h"
+	"FiltradosCatalogo.h"
+	"Utiles.h"
+
+1782015349 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\dependenciasmenu.h
+
+1782149280 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\dependenciasimpresion.h
+	"DependenciasLogicas.h"
+
+1782151756 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\dependenciaslogicas.h
+
+1782154472 source:c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\filtradoscatalogo.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"FiltradosCatalogo.h"
+	"DependenciasLogicas.h"
+	"Crear.h"
+	"Utiles.h"
+
+1782153176 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\filtradoscatalogo.h
+	"DependenciasLogicas.h"
+
+1782081994 source:c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\crear.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"FiltradosCatalogo.h"
+	"DependenciasLogicas.h"
+
+1782076472 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\crear.h
+
+1782076278 source:c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\crear.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"FiltradosCatalogo.h"
+	"DependenciasLogicas.h"
+
+1782076278 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\filtradoscatalogo.h
+	"DependenciasLogicas.h"
+
+1782076278 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\dependenciaslogicas.h
+
+1782076278 source:c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\dependenciasmenu.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"DependenciasMenu.h"
+
+1782076278 source:c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\filtradoscatalogo.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"FiltradosCatalogo.h"
+	"DependenciasLogicas.h"
+	"Crear.h"
+
+1782076278 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\crear.h
+
+1782076278 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\menuinicio.h
+
+1782076278 source:c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\menucatalogo.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"conio.h"
+	"MenuCatalogo.h"
+	"DependenciasImpresion.h"
+	"DependenciasLogicas.h"
+	"FiltradosCatalogo.h"
+
+1782076278 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\menucatalogo.h
+	"DependenciasLogicas.h"
+
+1782076278 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\dependenciasimpresion.h
+
+1782078121 source:c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\menugestiondepresentaciones.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"conio.h"
+	"MenuGestionDePresentaciones.h"
+	"DependenciasImpresion.h"
+	"artista.h"
+
+1782076278 c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\menugestiondepresentaciones.h
+
+1782076278 source:c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\menuinicio.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"conio.h"
+	"MenuGestionDePresentaciones.h"
+	"MenuCatalogo.h"
+	"MenuInicio.h"
+	"DependenciasImpresion.h"
+
+1782079043 source:c:\users\gamer\onedrive\documentos\github\gestor-de-festival-de-musica\dominio.c
+
+1782147415 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\presentaciones.h
+	"DependenciasLogicas.h"
+
+1782154242 source:c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\presentaciones.c
+	<stdio.h>
+	<stdlib.h>
+	"FiltradosCatalogo.h"
+	"presentaciones.h"
+	"Utiles.h"
+
+1782157585 source:c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\utiles.c
+	<stdio.h>
+	<stdlib.h>
+	"Utiles.h"
+
+1782154037 source:c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\escenario.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"escenario.h"
+
+1782149489 c:\users\walte\onedrive\escritorio\utn\programacion 1\gestion-de-festival-de-musica\escenario.h
+	"DependenciasLogicas.h"
+
+1782163433 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\artista.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"artista.h"
+	"DependenciasLogicas.h"
+
+1782163176 c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\artista.h
+	"DependenciasLogicas.h"
+
+1782160512 c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\dependenciaslogicas.h
+
+1782161641 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\crear.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"FiltradosCatalogo.h"
+	"DependenciasLogicas.h"
+
+1782161539 c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\filtradoscatalogo.h
+	"DependenciasLogicas.h"
+
+1782161626 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\dependenciasmenu.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"DependenciasLogicas.h"
+	"DependenciasImpresion.h"
+	"FiltradosCatalogo.h"
+	"Utiles.h"
+
+1782160512 c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\dependenciasimpresion.h
+	"DependenciasLogicas.h"
+
+1782160513 c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\utiles.h
+
+1782161554 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\filtradoscatalogo.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"FiltradosCatalogo.h"
+	"DependenciasLogicas.h"
+	"Crear.h"
+	"Utiles.h"
+
+1782160512 c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\crear.h
+
+1782160513 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\main.c
+	<stdio.h>
+	<stdlib.h>
+	"MenuInicio.h"
+	"artista.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"FiltradosCatalogo.h"
+	"DependenciasLogicas.h"
+	"Crear.h"
+
+1782160513 c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\menuinicio.h
+
+1782161600 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\menucatalogo.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"conio.h"
+	"MenuCatalogo.h"
+	"DependenciasImpresion.h"
+	"DependenciasLogicas.h"
+	"FiltradosCatalogo.h"
+	"artista.h"
+	"escenario.h"
+	"Utiles.h"
+
+1782160513 c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\menucatalogo.h
+	"DependenciasLogicas.h"
+
+1782161621 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\menugestiondepresentaciones.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"conio.h"
+	"artista.h"
+	"escenario.h"
+	"presentaciones.h"
+	"MenuGestionDePresentaciones.h"
+	"DependenciasImpresion.h"
+	"Utiles.h"
+	"FiltradosCatalogo.h"
+
+1782160513 c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\escenario.h
+	"DependenciasLogicas.h"
+
+1782160513 c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\presentaciones.h
+	"DependenciasLogicas.h"
+
+1782161953 c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\menugestiondepresentaciones.h
+
+1782160513 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\menuinicio.c
+	<stdio.h>
+	<stdlib.h>
+	"string.h"
+	"conio.h"
+	"MenuGestionDePresentaciones.h"
+	"MenuCatalogo.h"
+	"MenuInicio.h"
+	"DependenciasImpresion.h"
+
+1782160513 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\dominio.c
+
+1782161646 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\presentaciones.c
+	<stdio.h>
+	<stdlib.h>
+	"FiltradosCatalogo.h"
+	"presentaciones.h"
+	"Utiles.h"
+
+1782161525 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\escenario.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"escenario.h"
+
+1782161633 source:c:\users\juanc\onedrive\escritorio\gestor-de-festival-de-musica-main\gestor-de-festival-de-musica-main\utiles.c
+	<stdio.h>
+	<stdlib.h>
+	"Utiles.h"
+
